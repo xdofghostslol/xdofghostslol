@@ -28,6 +28,15 @@
   <img src="https://skillicons.dev/icons?i=python,js,nodejs,mongodb,git,github,vscode&theme=dark" />
 </p>
 
+
+<h2 align="center">GitHub Statistics</h2>
+
+<p align="center">
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=xdofghostslol&show_icons=true&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=FFFFFF&icon_color=FFFFFF" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xdofghostslol&layout=compact&theme=transparent&hide_border=true&title_color=FFFFFF&text_color=FFFFFF" />
+</p>
+
+
 ### Featured Project
 
 **AntiEvents**
