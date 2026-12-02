@@ -45,6 +45,23 @@
 - Developed under Vortexandarm
 - Source code is private
 
+### AntiEvents
+
+Advanced Discord Server Protection System.
+
+Developed by Vortexandarm.
+
+<p align="center">
+  <a href="https://discord.com/oauth2/authorize?client_id=1525515228228358296&permissions=0&integration_type=0&scope=applications.commands+bot">
+    <img src="https://img.shields.io/badge/INVITE%20ANTIEVENTS-FFFFFF?style=for-the-badge&logo=discord&logoColor=000000&labelColor=000000" />
+  </a>
+</p>
+
+<p align="center">
+  <i>Protect your community with AntiEvents.</i>
+</p>
+
+
 ### Currently Learning
 
 - Advanced JavaScript
