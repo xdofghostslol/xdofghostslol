@@ -1,8 +1,8 @@
-<h1 align="center">Hey, I'm Notghostxd </h1>
+ <h1 align="center">Hey, I'm Notghostxd </h1>
 
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Discord+Bot+Developer;JavaScript+%7C+Python+Developer;Building+AntiEvents;Backend+%26+Automation+Enthusiast" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Discord+Bot+Developer;JavaScript+%7C+Python+%7C+Rust+Developer;Building+AntiEvents;Backend+%26+Automation+Enthusiast" />
 </p>
 
 
@@ -17,7 +17,7 @@
 ### About Me
 
 - Discord Bot Developer
-- Working with JavaScript and Python
+- Working with JavaScript, Python and Rust
 - Building AntiEvents
 - Member of Vortexandarm
 - Interested in backend development and automation
@@ -25,7 +25,7 @@
 ### Languages & Tools
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,nodejs,mongodb,git,github,vscode&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,js,nodejs,rust,mongodb,git,github,vscode&theme=dark" />
 </p>
 
 
@@ -53,7 +53,7 @@ Developed by Vortexandarm.
 
 <p align="center">
   <a href="https://discord.com/oauth2/authorize?client_id=1525515228228358296&permissions=8&integration_type=0&scope=applications.commands+bot">
-    <img src="https://img.shields.io/badge/INVITE%20ANTIEVENTS-FFFFFF?style=for-the-badge&logo=discord&logoColor=000000&labelColor=000000" />
+    <img src="https://img.shields.io/badge/Add%20AntiEvents%20to%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Add AntiEvents to Discord" />
   </a>
 </p>
 
@@ -69,6 +69,7 @@ Developed by Vortexandarm.
 
 - Advanced JavaScript
 - Python
+- Rust
 - Backend development
 - Discord API
 
@@ -77,4 +78,3 @@ Developed by Vortexandarm.
 <p align="center">
   Thanks for visiting my profile!
 </p>
-
