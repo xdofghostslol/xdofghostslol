@@ -18,7 +18,6 @@
 
 - Discord Bot Developer
 - Working with JavaScript, Python and Rust
-- Using Claude for coding and problem solving
 - Building AntiEvents
 - Interested in backend development and automation
 
@@ -26,9 +25,6 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,nodejs,rust,mongodb,git,github,vscode&theme=dark" />
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white" alt="Claude" />
-</p>
-
 
 <h2 align="center">GitHub Statistics</h2>
 
