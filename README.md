@@ -18,6 +18,7 @@
 
 - Discord Bot Developer
 - Working with JavaScript, Python and Rust
+- Using Claude for coding and problem solving
 - Building AntiEvents
 - Interested in backend development and automation
 
@@ -25,6 +26,7 @@
 
 <p align="left">
   <img src="https://skillicons.dev/icons?i=python,js,nodejs,rust,mongodb,git,github,vscode&theme=dark" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white" alt="Claude" />
 </p>
 
 
@@ -48,7 +50,7 @@ Advanced Discord Server Protection System.
 
 <p align="center">
   <a href="https://discord.com/oauth2/authorize?client_id=1525515228228358296&permissions=8&integration_type=0&scope=applications.commands+bot">
-    <img src="https://img.shields.io/badge/Add%20AntiEvents%20to%20Discord-5865F2?style=flat&logo=discord&logoColor=white" alt="Add AntiEvents to Discord" />
+    <img src="https://img.shields.io/badge/Add%20AntiEvents%20to%20Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Add AntiEvents to Discord" />
   </a>
 </p>
 
